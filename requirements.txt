@@ -1,0 +1,14 @@
+# Quantitative Research Portfolio — Dependencies
+# Python 3.9+ recommended
+
+numpy>=1.24.0,<3.0.0
+scipy>=1.10.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: testing and code quality
+pytest>=7.0.0
+mypy>=1.0.0
